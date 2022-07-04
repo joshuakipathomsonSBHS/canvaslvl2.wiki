@@ -23,3 +23,11 @@ What variables/ constants will you need?
  
 
 Update the sprite behavior to be pseudo code with conditions and vars  
+
+
+
+---------------
+
+Documenting of the game
+
+4/7/22 - Canvas is all setup and ready to add player into the canvas. 
